@@ -1,0 +1,194 @@
+{
+  "title": "C9-自我怀疑+兴趣坚持",
+  "startNodeId": "C9_001",
+  "nodes": [
+    {
+      "nodeId": "C9_001",
+      "dialogueText": "我喜欢画画，偷偷报名了学校的插画比赛，每天放学后都在画室练习到闭馆。昨天和同桌小I分享我的参赛草稿时，TA笑着说：“你这画得也太普通了吧？线条歪歪扭扭，颜色搭配也奇怪，肯定拿不到奖。” 旁边几个同学也跟着附和，我看着画纸上的草稿，突然觉得自己确实没什么天赋，当场把画纸揉成了团。",
+      "imageResPath": "Images/C9_001.png",
+      "posX": 100,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C9_001_opt01",
+          "text": "生气地说：“你懂什么！我觉得好看就行，不用你评价！” 拿着画纸转身跑开",
+          "nextNodeId": "C9_002",
+          "scoreEffects": [{"key": "激越", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C9_001_opt02",
+          "text": "低着头不说话，回到座位后趴在桌上哭，觉得自己不该浪费时间画画",
+          "nextNodeId": "C9_003",
+          "scoreEffects": [{"key": "自我否定", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C9_001_opt03",
+          "text": "冷静地说：“可能我确实还有很多不足，不过我挺喜欢画画的，会继续练习。”",
+          "nextNodeId": "C9_002",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C9_001_opt04",
+          "text": "尴尬地笑了笑说“确实一般”，心里却暗下决心要画得更好",
+          "nextNodeId": "C9_003",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C9_002",
+      "dialogueText": "你刚跑出教室，画室的张老师就叫住了你——TA正好路过，听到了刚才的对话。张老师接过你揉皱的画纸，慢慢展开说：“你的草稿里有很有意思的想法，比如这个‘猫咪抱着月亮’的构图，很有童趣。线条和颜色可以慢慢练，但这种独特的想象力，不是每个人都有的。”",
+      "imageResPath": "Images/C9_002.png",
+      "posX": 300,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C9_002_opt01",
+          "text": "眼睛一亮说“真的吗？我还以为这个构图很奇怪呢！”",
+          "nextNodeId": "C9_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C9_002_opt02",
+          "text": "有点犹豫说“可是他们都说我画得不好，我怕比赛拿不到奖”",
+          "nextNodeId": "C9_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C9_002_opt03",
+          "text": "低头说“谢谢老师，我再想想要不要继续参加比赛”",
+          "nextNodeId": "C9_003",
+          "scoreEffects": [{"key": "退缩", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C9_002_opt04",
+          "text": "认真说“老师，您能教教我怎么改进线条吗？我想把这幅画改得更好”",
+          "nextNodeId": "C9_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C9_003",
+      "dialogueText": "接下来几天，你没再去画室，把画具收进了柜子里。直到周五下午，张老师把你叫到画室，指着墙上一幅学生作品说：“这是去年比赛的三等奖作品，你看作者的线条，当时比你现在还生涩，但他的创意很特别，评委很喜欢。画画不是比谁的技巧完美，是比谁能表达出自己的想法。”",
+      "imageResPath": "Images/C9_003.png",
+      "posX": 500,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C9_003_opt01",
+          "text": "看着作品说“原来这样！我想把我的草稿继续画完，就算拿不到奖也没关系”",
+          "nextNodeId": "C9_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C9_003_opt02",
+          "text": "还是没信心说“我怕画出来还是不好看，别人会笑话我”",
+          "nextNodeId": "C9_End01",
+          "scoreEffects": [{"key": "自我否定", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C9_003_opt03",
+          "text": "点点头说“我试试吧，不过我可能还是画不好”",
+          "nextNodeId": "C9_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C9_003_opt04",
+          "text": "笑着说“那我今晚就把画具拿出来，明天来画室找您请教”",
+          "nextNodeId": "C9_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C9_004",
+      "dialogueText": "你花了一周时间修改作品，张老师帮你调整了颜色搭配，还教你用不同的笔触表现猫咪的毛发。比赛结果公布那天，你惊喜地发现自己获得了“最佳创意奖”，评委点评里写着：“作品充满想象力，用简单的线条传递出温暖的情绪，很有个人风格。” 小I看到结果后，不好意思地过来对你说：“之前我说得太武断了，你的画真的很有创意！”",
+      "imageResPath": "Images/C9_004.png",
+      "posX": 700,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C9_004_opt01",
+          "text": "笑着说“没事！谢谢你的评价，让我更想证明自己了”",
+          "nextNodeId": "C9_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C9_004_opt02",
+          "text": "摇摇头说“其实我也差点放弃，多亏了张老师鼓励我”",
+          "nextNodeId": "C9_End01",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C9_004_opt03",
+          "text": "无所谓地说“还行吧，就是没想到能获奖”，心里却很开心",
+          "nextNodeId": "C9_End02",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C9_004_opt04",
+          "text": "调侃说“那你以后可得好好跟我学画画，我教你怎么想创意”",
+          "nextNodeId": "C9_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C9_End01",
+      "dialogueText": "坚持自己喜欢的事，从来不需要别人的认可。每一次不放弃，都是对自己的肯定。",
+      "imageResPath": "Images/C9_End01.png",
+      "posX": 900,
+      "posY": 200,
+      "options": []
+    },
+    {
+      "nodeId": "C9_End02",
+      "dialogueText": "不张扬，不炫耀，把喜欢的事悄悄做好，惊喜总会在不经意间出现。",
+      "imageResPath": "Images/C9_End02.png",
+      "posX": 900,
+      "posY": 300,
+      "options": []
+    },
+    {
+      "nodeId": "C9_End03",
+      "dialogueText": "恭喜解锁“创意小画家”称号！天赋可以慢慢练，但热爱和坚持，是最珍贵的画笔。",
+      "imageResPath": "Images/C9_End03.png",
+      "posX": 900,
+      "posY": 400,
+      "options": []
+    }
+  ]
+}

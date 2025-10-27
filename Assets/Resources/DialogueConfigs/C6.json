@@ -1,0 +1,98 @@
+{
+    "title": "C6-学习压力+自我否定",
+    "startNodeId": "C6_001",
+    "nodes": [
+      {
+        "nodeId": "C6_001",
+        "dialogueText": "最近考试周快到了，我坐在图书馆，看着厚厚的书本，却一个字都看不进去。",
+        "imageResPath": "Images/C6_001.png",
+        "posX": 100,
+        "posY": 200,
+        "options": [
+          {
+            "id": "C6_001_opt01",
+            "text": "焦虑地翻看资料，却什么也记不住",
+            "nextNodeId": "C6_002",
+            "scoreEffects": [
+              { "key": "焦虑", "value": 0.25 }
+            ]
+          },
+          {
+            "id": "C6_001_opt02",
+            "text": "放下书本，看手机缓一会",
+            "nextNodeId": "C6_003",
+            "scoreEffects": []
+          },
+          {
+            "id": "C6_001_opt03",
+            "text": "写下复习计划，从简单的开始做",
+            "nextNodeId": "C6_002",
+            "scoreEffects": []
+          }
+        ]
+      },
+      {
+        "nodeId": "C6_002",
+        "dialogueText": "我努力复习，但效率很低，看着别人学得那么拼，我突然感到很挫败。",
+        "imageResPath": "Images/C6_002.png",
+        "posX": 350,
+        "posY": 200,
+        "options": [
+          {
+            "id": "C6_002_opt01",
+            "text": "怀疑自己是不是不够聪明",
+            "nextNodeId": "C6_End01",
+            "scoreEffects": [
+              { "key": "自我否定", "value": 0.25 }
+            ]
+          },
+          {
+            "id": "C6_002_opt02",
+            "text": "继续学，总会有进步",
+            "nextNodeId": "C6_End02",
+            "scoreEffects": []
+          }
+        ]
+      },
+      {
+        "nodeId": "C6_003",
+        "dialogueText": "刷着社交媒体，看到别人晒的高分成绩，我突然失去了动力。",
+        "imageResPath": "Images/C6_003.png",
+        "posX": 350,
+        "posY": 300,
+        "options": [
+          {
+            "id": "C6_003_opt01",
+            "text": "感觉努力没意义了",
+            "nextNodeId": "C6_End01",
+            "scoreEffects": [
+              { "key": "抑郁情绪", "value": 0.25 }
+            ]
+          },
+          {
+            "id": "C6_003_opt02",
+            "text": "关掉手机，继续复习",
+            "nextNodeId": "C6_End02",
+            "scoreEffects": []
+          }
+        ]
+      },
+      {
+        "nodeId": "C6_End01",
+        "dialogueText": "你感到沮丧，但请记住，你不是一个人在奋斗。",
+        "imageResPath": "Images/C6_End01.png",
+        "posX": 600,
+        "posY": 200,
+        "options": []
+      },
+      {
+        "nodeId": "C6_End02",
+        "dialogueText": "即使脚步慢一点，也是在朝前走。",
+        "imageResPath": "Images/C6_End02.png",
+        "posX": 600,
+        "posY": 300,
+        "options": []
+      }
+    ]
+  }
+  

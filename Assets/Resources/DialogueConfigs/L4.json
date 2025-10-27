@@ -1,0 +1,194 @@
+{
+  "title": "C10-亲情理解+成长蜕变",
+  "startNodeId": "C10_001",
+  "nodes": [
+    {
+      "nodeId": "C10_001",
+      "dialogueText": "高考结束后，我想填报外地的大学，去看看更广阔的世界。但爸妈坚决反对，说“女孩子离家太远不安全，就在本地读师范，毕业当老师多稳定”。昨晚和他们吵架时，爸爸气得摔了杯子：“我们都是为你好！你怎么这么不懂事！” 我躲在房间里哭，觉得他们根本不理解我的想法，只把我当小孩。",
+      "imageResPath": "Images/C10_001.png",
+      "posX": 100,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C10_001_opt01",
+          "text": "冲出去反驳：“我的人生我自己决定！你们别想控制我！” 摔门出去",
+          "nextNodeId": "C10_002",
+          "scoreEffects": [{"key": "激越", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C10_001_opt02",
+          "text": "趴在床上哭到天亮，觉得爸妈不支持自己，未来没希望了",
+          "nextNodeId": "C10_003",
+          "scoreEffects": [{"key": "抑郁情绪", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C10_001_opt03",
+          "text": "第二天早上主动找爸妈：“我们好好聊聊吧，我想说说我为什么想去外地读书。”",
+          "nextNodeId": "C10_002",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C10_001_opt04",
+          "text": "没再争辩，默默把志愿表上的外地大学改成本地师范，心里却很不甘心",
+          "nextNodeId": "C10_003",
+          "scoreEffects": [{"key": "妥协", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C10_002",
+      "dialogueText": "你坐在沙发上，拿出提前查好的外地大学专业介绍说：“我想去的这个专业是全国排名靠前的，那边有很多实习机会，我想毕业后进互联网公司做设计。而且学校离高铁站很近，周末想回家随时都能回。” 妈妈红着眼眶说：“我们不是想控制你，你小时候发烧住院，我和你爸守了三天三夜，就怕你有事。你第一次离家这么远，我们放心不下。”",
+      "imageResPath": "Images/C10_002.png",
+      "posX": 300,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C10_002_opt01",
+          "text": "握住妈妈的手说：“我知道你们担心我，我会每天给你们发消息，放假就回家陪你们”",
+          "nextNodeId": "C10_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C10_002_opt02",
+          "text": "有点无奈说“我都18岁了，能照顾好自己，你们别太担心”",
+          "nextNodeId": "C10_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C10_002_opt03",
+          "text": "犹豫地说“那我再考虑考虑，要不要报本地的备选志愿”",
+          "nextNodeId": "C10_003",
+          "scoreEffects": [{"key": "犹豫", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C10_002_opt04",
+          "text": "提议：“我们一起看看学校的宿舍环境和安保措施，你们放心了，我也能安心去读”",
+          "nextNodeId": "C10_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C10_003",
+      "dialogueText": "志愿填报截止前一天，爸爸突然递给你一张机票：“这是去你想去的城市的机票，周末我陪你去学校看看。你妈昨晚查了一晚上那个城市的天气和美食，说要给你准备厚外套和家乡的特产。” 你愣住了，原来他们一直偷偷在了解你想去的地方。",
+      "imageResPath": "Images/C10_003.png",
+      "posX": 500,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C10_003_opt01",
+          "text": "眼眶发红说“谢谢爸妈！你们真好，我还以为你们不同意呢”",
+          "nextNodeId": "C10_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C10_003_opt02",
+          "text": "小声说“其实我也可以报本地的，不用这么麻烦”",
+          "nextNodeId": "C10_End01",
+          "scoreEffects": [{"key": "妥协", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C10_003_opt03",
+          "text": "笑着说“那我们去学校附近吃特色小吃，我早就查好攻略了”",
+          "nextNodeId": "C10_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C10_003_opt04",
+          "text": "认真说“爸妈，不管我去哪里读书，我永远都是你们的女儿”",
+          "nextNodeId": "C10_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C10_004",
+      "dialogueText": "周末和爸爸去了外地的大学，老师带你们参观了画室和设计实验室，爸爸悄悄对你说：“这里的条件确实好，比本地的学校专业。你放心去读，我和你妈在家会照顾好自己，你也要好好吃饭，别熬夜。” 志愿填报那天，爸妈陪着你一起提交了志愿表，妈妈还在你的行李箱里塞了一张纸条：“想家了就回来，家里永远是你的港湾。”",
+      "imageResPath": "Images/C10_004.png",
+      "posX": 700,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C10_004_opt01",
+          "text": "抱住爸妈说“我爱你们！等我放假回来给你们带礼物”",
+          "nextNodeId": "C10_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C10_004_opt02",
+          "text": "点点头说“我会好好读书，不让你们失望”",
+          "nextNodeId": "C10_End01",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C10_004_opt03",
+          "text": "无所谓地说“好了，志愿报完了，我们去吃火锅庆祝吧”",
+          "nextNodeId": "C10_End02",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C10_004_opt04",
+          "text": "调皮地说“那你们要每天想我，不然我会偷偷回家查岗哦”",
+          "nextNodeId": "C10_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C10_End01",
+      "dialogueText": "亲情不是束缚，而是彼此理解的温柔。你的退让和他们的妥协，都是爱的证明。",
+      "imageResPath": "Images/C10_End01.png",
+      "posX": 900,
+      "posY": 200,
+      "options": []
+    },
+    {
+      "nodeId": "C10_End02",
+      "dialogueText": "把爱藏在日常的调侃里，不刻意煽情，却让亲情更自在温暖。",
+      "imageResPath": "Images/C10_End02.png",
+      "posX": 900,
+      "posY": 300,
+      "options": []
+    },
+    {
+      "nodeId": "C10_End03",
+      "dialogueText": "恭喜解锁“亲情粘合剂”称号！成长是一场双向的奔赴，你奔向远方，他们在身后为你守望。",
+      "imageResPath": "Images/C10_End03.png",
+      "posX": 900,
+      "posY": 400,
+      "options": []
+    }
+  ]
+}

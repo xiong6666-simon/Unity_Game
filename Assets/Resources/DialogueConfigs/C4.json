@@ -1,0 +1,194 @@
+{
+  "title": "C4-朋友误解+信任重建",
+  "startNodeId": "C4_001",
+  "nodes": [
+    {
+      "nodeId": "C4_001",
+      "dialogueText": "我和小E是从小一起长大的朋友，上周她生日，我提前准备了手工相册当礼物，却在生日当天临时被老师叫去帮忙整理竞赛资料，没赶上她的生日会。今天在学校遇到她，她扭头就走，我追上去问怎么了，她冷冷地说：“你根本没把我当朋友，连我生日都不来，还说什么‘最好的礼物’，都是骗人的。”",
+      "imageResPath": "Images/C4_001",
+      "posX": 100,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C4_001_opt01",
+          "text": "生气地说：“我是被老师叫走的！你不信就算了，反正我问心无愧！” 转身离开",
+          "nextNodeId": "C4_002",
+          "scoreEffects": [{"key": "激越", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C4_001_opt02",
+          "text": "心里又急又委屈，眼泪在眼眶里打转，却不知道怎么解释",
+          "nextNodeId": "C4_003",
+          "scoreEffects": [{"key": "抑郁情绪", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C4_001_opt03",
+          "text": "拉着她的胳膊说：“你听我解释，我真的是临时有事，礼物还在我书包里，没骗你。”",
+          "nextNodeId": "C4_002",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C4_001_opt04",
+          "text": "没再解释，把手工相册塞给她就走，想着“信不信随你”",
+          "nextNodeId": "C4_003",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C4_002",
+      "dialogueText": "小E半信半疑地停下脚步，你从书包里掏出手工相册——里面贴满了你们从小到大的合照，每一张下面都写着你记得的小事：“三年级你帮我挡欺负我的男生”“去年我生病你陪我输液一下午”。她翻着翻着，眼眶红了，老师这时正好路过，笑着说：“小E啊，上周多亏你朋友帮忙整理竞赛资料，不然我都赶不上提交截止时间。”",
+      "imageResPath": "Images/C4_002",
+      "posX": 300,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C4_002_opt01",
+          "text": "看着她笑说：“现在相信我不是故意不来了吧？生日祝福补给你！”",
+          "nextNodeId": "C4_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C4_002_opt02",
+          "text": "有点委屈说：“你刚才那么说我，我还以为我们的友谊就这么算了”",
+          "nextNodeId": "C4_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C4_002_opt03",
+          "text": "尴尬地挠挠头说：“没事就好，我还怕你真生气了”",
+          "nextNodeId": "C4_003",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C4_002_opt04",
+          "text": "调侃说：“那你得请我喝奶茶赔罪，谁让你冤枉我”",
+          "nextNodeId": "C4_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C4_003",
+      "dialogueText": "下午收到小E发来的消息，附了一张她抱着手工相册的自拍，配文：“对不起，早上错怪你了，我不该没问清楚就发脾气。放学后老地方见，我请你喝奶茶。” 你看着消息，心里的委屈一下子散了。",
+      "imageResPath": "Images/C4_003",
+      "posX": 500,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C4_003_opt01",
+          "text": "回复：“没事！放学见，我要喝最大杯的珍珠奶茶！”",
+          "nextNodeId": "C4_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C4_003_opt02",
+          "text": "回复：“其实我早上也不该跟你急，我们都有错”",
+          "nextNodeId": "C4_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C4_003_opt03",
+          "text": "简单回复：“好，放学见”，心里却还是有点在意早上的事",
+          "nextNodeId": "C4_End01",
+          "scoreEffects": [{"key": "介怀", "value": 0.2}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C4_003_opt04",
+          "text": "回复：“那你记得多带点钱，我还要吃烤肠！”",
+          "nextNodeId": "C4_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C4_004",
+      "dialogueText": "放学后在奶茶店，小E把一杯珍珠奶茶推给你，从包里掏出一个小盒子：“这个是补你的‘道歉礼物’，上次逛街看到你盯着它看了好久。” 打开盒子，里面是你之前喜欢却没舍得买的钥匙扣。她笑着说：“以后不管发生什么，我都先听你解释，再也不冤枉你了。”",
+      "imageResPath": "Images/C4_004",
+      "posX": 700,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C4_004_opt01",
+          "text": "接过钥匙扣说：“我们可是从小一起长大的，这点信任还是要有的！”",
+          "nextNodeId": "C4_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C4_004_opt02",
+          "text": "笑着说：“谢谢！那我们以后有误会都要及时说清楚，别冷战”",
+          "nextNodeId": "C4_End01",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C4_004_opt03",
+          "text": "无所谓地说“还行，这个钥匙扣挺好看的”，心里却很开心",
+          "nextNodeId": "C4_End02",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C4_004_opt04",
+          "text": "假装生气说：“这就想打发我？下次生日你得陪我玩一整天！”",
+          "nextNodeId": "C4_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C4_End01",
+      "dialogueText": "真正的友谊，从来不怕误会，怕的是不肯低头的骄傲。一次坦诚的解释，就能让裂痕变成纽带。",
+      "imageResPath": "Images/C4_End01",
+      "posX": 900,
+      "posY": 200,
+      "options": []
+    },
+    {
+      "nodeId": "C4_End02",
+      "dialogueText": "不把情绪挂在脸上，不纠结小事，这样的相处方式，反而让友谊更轻松。",
+      "imageResPath": "Images/C4_End02",
+      "posX": 900,
+      "posY": 300,
+      "options": []
+    },
+    {
+      "nodeId": "C4_End03",
+      "dialogueText": "恭喜解锁“友谊守护者”称号！信任和沟通，是让友谊长久的秘密武器。",
+      "imageResPath": "Images/C4_End03",
+      "posX": 900,
+      "posY": 400,
+      "options": []
+    }
+  ]
+}

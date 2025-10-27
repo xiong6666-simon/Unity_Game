@@ -1,0 +1,194 @@
+{
+  "title": "C1-学业压力+同伴竞争",
+  "startNodeId": "C1_001",
+  "nodes": [
+    {
+      "nodeId": "C1_001",
+      "dialogueText": "期末考临近，我和同桌小B约定一起复习。但最近发现，小B总躲着我独自去图书馆，甚至借的复习资料也不再分享，上次问TA一道数学题，TA也含糊其辞说“自己还没搞懂”，转头却看见TA在给另一个同学讲同一道题。",
+      "imageResPath": "Images/C1_001",
+      "posX": 100,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C1_001_opt01",
+          "text": "追上小B质问：“你是不是怕我超过你，故意藏着掖着？”",
+          "nextNodeId": "C1_002",
+          "scoreEffects": [{"key": "激越", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C1_001_opt02",
+          "text": "心里堵得慌，觉得被最好的复习搭子排挤，默默回座位生闷气",
+          "nextNodeId": "C1_003",
+          "scoreEffects": [{"key": "抑郁情绪", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C1_001_opt03",
+          "text": "放学时拦住小B，笑着说：“最近总见不到你，是不是复习压力太大想独处呀？”",
+          "nextNodeId": "C1_002",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C1_001_opt04",
+          "text": "没太在意，转头找前桌组队复习，想着“谁还没个小秘密”",
+          "nextNodeId": "C1_003",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C1_002",
+      "dialogueText": "小B被问得红了脸，踢了踢地面小声说：“我爸妈上周来开家长会，说我这次模考比你低了20分，让我‘别总跟你玩，多花时间自己学’……我怕你觉得我小心眼，才不敢跟你说实话。”",
+      "imageResPath": "Images/C1_002",
+      "posX": 300,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C1_002_opt01",
+          "text": "觉得TA太敏感，冷笑一声：“你爸妈想多了吧，我根本没把你当对手。” 转身走掉",
+          "nextNodeId": "C1_003",
+          "scoreEffects": [{"key": "冷漠", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C1_002_opt02",
+          "text": "拍了拍TA的肩膀：“我们是朋友又不是敌人，你数学弱我英语差，正好互相补啊！”",
+          "nextNodeId": "C1_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C1_002_opt03",
+          "text": "尴尬地挠挠头：“那……你先按你爸妈说的来？等你想一起复习了再找我。”",
+          "nextNodeId": "C1_003",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C1_002_opt04",
+          "text": "从书包掏出英语笔记：“诺，我整理的作文模板，你把数学错题集借我，咱们等价交换！”",
+          "nextNodeId": "C1_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C1_003",
+      "dialogueText": "期末考结束后，成绩榜贴在教学楼前，我和小B的总分只差3分。我刚看完榜，就撞见小B拿着两瓶冰红茶站在不远处，眼神躲闪。",
+      "imageResPath": "Images/C1_003",
+      "posX": 500,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C1_003_opt01",
+          "text": "主动走过去：“可以啊，差3分就追上我了！这瓶冰红茶是不是给我的？”",
+          "nextNodeId": "C1_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C1_003_opt02",
+          "text": "假装没看见，低头绕路走，心里还是有点介意之前的事",
+          "nextNodeId": "C1_End01",
+          "scoreEffects": [{"key": "回避", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C1_003_opt03",
+          "text": "笑着喊TA：“喂，这次你数学进步好大，快说是不是偷偷卷我？”",
+          "nextNodeId": "C1_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C1_003_opt04",
+          "text": "走过去问：“之前你躲着我复习，现在考完了，我们还能当朋友吗？”",
+          "nextNodeId": "C1_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C1_004",
+      "dialogueText": "小B把冰红茶塞给我，挠着头笑：“其实考完我就后悔了，这几周一个人复习好无聊，还总担心你生气。你的英语笔记帮了我大忙，下次期中，我们还一起复习吧？”",
+      "imageResPath": "Images/C1_004",
+      "posX": 700,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C1_004_opt01",
+          "text": "接过饮料碰了碰TA的瓶子：“早等你来约了！下次再躲我，就罚你请我吃火锅。”",
+          "nextNodeId": "C1_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C1_004_opt02",
+          "text": "点点头：“行啊，不过下次有话直说，别再藏着掖着了。”",
+          "nextNodeId": "C1_End01",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C1_004_opt03",
+          "text": "无所谓地摆摆手：“都行，反正一起复习效率高，我也省事。”",
+          "nextNodeId": "C1_End02",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C1_004_opt04",
+          "text": "笑着说：“可以，但你得把你那本数学压轴题秘籍借我抄抄！”",
+          "nextNodeId": "C1_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C1_End01",
+      "dialogueText": "有些小疙瘩总会慢慢消掉，真诚的沟通永远是最好的解药。",
+      "imageResPath": "Images/C1_End01",
+      "posX": 900,
+      "posY": 200,
+      "options": []
+    },
+    {
+      "nodeId": "C1_End02",
+      "dialogueText": "佛系社交，舒服就靠近，不用勉强自己纠结细节。",
+      "imageResPath": "Images/C1_End02",
+      "posX": 900,
+      "posY": 300,
+      "options": []
+    },
+    {
+      "nodeId": "C1_End03",
+      "dialogueText": "恭喜解锁“最佳学习搭子”成就！原来竞争也可以是互相成就的温暖。",
+      "imageResPath": "Images/C1_End03",
+      "posX": 900,
+      "posY": 400,
+      "options": []
+    }
+  ]
+}

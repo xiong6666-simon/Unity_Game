@@ -1,0 +1,194 @@
+{
+  "title": "C2-社团冲突+自我价值",
+  "startNodeId": "C2_001",
+  "nodes": [
+    {
+      "nodeId": "C2_001",
+      "dialogueText": "我加入学校话剧社半年，和社员小C一起负责期末汇演的剧本改编。昨天排练时，社长当着所有人的面翻着我的剧本说：“你这版本太平淡了，没冲突没亮点，不如小C的有舞台感，今晚就按小C的改。” 周围社员的目光让我脸发烫，手里的剧本都攥皱了。",
+      "imageResPath": "Images/C2_001",
+      "posX": 100,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C2_001_opt01",
+          "text": "当场站起来反驳：“你根本没看懂我埋的伏笔！” 摔下剧本转身离开排练厅",
+          "nextNodeId": "C2_002",
+          "scoreEffects": [{"key": "激越", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C2_001_opt02",
+          "text": "低着头小声说“好”，心里却堵得慌，觉得自己果然没创作天赋",
+          "nextNodeId": "C2_003",
+          "scoreEffects": [{"key": "自我否定", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C2_001_opt03",
+          "text": "深吸一口气说：“社长，我想课后和你单独聊聊我的设计思路，可能我没讲清楚。”",
+          "nextNodeId": "C2_002",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C2_001_opt04",
+          "text": "表面点头答应，排练结束后悄悄拉住小C：“你的版本能借我看看吗？想参考下冲突设计。”",
+          "nextNodeId": "C2_003",
+          "scoreEffects": [{"key": "多疑", "value": 0.15}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C2_002",
+      "dialogueText": "课后在社团办公室，社长先叹了口气：“其实你剧本里的人物细节很扎实，比如主角的童年回忆线，我知道你花了很多心思。但汇演要吸引观众，需要更直接的冲突，我昨天说话太急，没顾及你的感受，对不起。” 他指着剧本补充，“小C的冲突线不错，但细节是空的，你们俩的版本其实能互补。”",
+      "imageResPath": "Images/C2_002",
+      "posX": 300,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C2_002_opt01",
+          "text": "还是有点气，说“早这么说不就好了”，扭头就走",
+          "nextNodeId": "C2_003",
+          "scoreEffects": [{"key": "易怒", "value": 0.2}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C2_002_opt02",
+          "text": "舒展眉头说：“好啊，那我今晚找小C聊聊，看看怎么把细节和冲突结合起来。”",
+          "nextNodeId": "C2_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C2_002_opt03",
+          "text": "犹豫地说“我怕和小C合不来，万一吵起来反而耽误进度”，想放弃改编",
+          "nextNodeId": "C2_003",
+          "scoreEffects": [{"key": "退缩", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C2_002_opt04",
+          "text": "提议：“不如我们三个现在就一起讨论？把各自的亮点都列出来，效率更高。”",
+          "nextNodeId": "C2_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C2_003",
+      "dialogueText": "第二天排练前，小C主动走到我身边，手里拿着两份剧本的对比笔记，笔记上用不同颜色标注了“可以保留的细节”和“需要强化的冲突”。TA笑着说：“我昨天看了你的剧本，主角那段和奶奶的对手戏写得特别打动人，我们能不能把这段加进我的冲突线里？肯定比单独一个版本好。”",
+      "imageResPath": "Images/C2_003",
+      "posX": 500,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C2_003_opt01",
+          "text": "惊讶又有点感动，说“好啊！我们现在就找个地方一起改”",
+          "nextNodeId": "C2_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C2_003_opt02",
+          "text": "怀疑TA是不是社长派来的，冷淡地说“再说吧，我还没看完你的版本”",
+          "nextNodeId": "C2_End01",
+          "scoreEffects": [{"key": "多疑", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C2_003_opt03",
+          "text": "笑着拍TA的肩膀：“早该这样了！我还以为你觉得我的版本很无聊呢。”",
+          "nextNodeId": "C2_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C2_003_opt04",
+          "text": "还是没信心，说“我怕改不好拖大家后腿，你主导就行，我辅助你”",
+          "nextNodeId": "C2_End01",
+          "scoreEffects": [{"key": "自我否定", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C2_004",
+      "dialogueText": "我们花了三天课余时间一起改剧本，把小C设计的“主角和对手的职场冲突”与我写的“主角和奶奶的亲情线”结合起来。彩排时，当主角说出“奶奶说过，输赢不重要，对得起自己就行”时，台下有社员悄悄抹了眼泪。社长在后台朝我们竖了大拇指：“这版本比我预期的还好！”",
+      "imageResPath": "Images/C2_004",
+      "posX": 700,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C2_004_opt01",
+          "text": "心里满是成就感，和小C击掌说“合作愉快！下次有机会还一起创作”",
+          "nextNodeId": "C2_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C2_004_opt02",
+          "text": "笑着说“还好没放弃，不然就错过这么好的版本了”",
+          "nextNodeId": "C2_End01",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C2_004_opt03",
+          "text": "挠挠头说“其实我之前还怕和你合不来，看来是我想多了”",
+          "nextNodeId": "C2_End01",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C2_004_opt04",
+          "text": "拉着小C说“走！今晚去吃火锅庆祝，就当是你请我的‘合作费’”",
+          "nextNodeId": "C2_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C2_End01",
+      "dialogueText": "你的坚持和包容，让冲突变成了成长的阶梯。慢慢来，你值得被看见。",
+      "imageResPath": "Images/C2_End01",
+      "posX": 900,
+      "posY": 200,
+      "options": []
+    },
+    {
+      "nodeId": "C2_End02",
+      "dialogueText": "有时候退一步不是认输，是给自己留更多观察和思考的空间。",
+      "imageResPath": "Images/C2_End02",
+      "posX": 900,
+      "posY": 300,
+      "options": []
+    },
+    {
+      "nodeId": "C2_End03",
+      "dialogueText": "恭喜解锁“黄金创作搭档”称号！原来不同的声音碰撞，能开出更美的花。",
+      "imageResPath": "Images/C2_End03",
+      "posX": 900,
+      "posY": 400,
+      "options": []
+    }
+  ]
+}

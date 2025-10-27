@@ -1,0 +1,194 @@
+{
+  "title": "C3-宿舍矛盾+生活习惯",
+  "startNodeId": "C3_001",
+  "nodes": [
+    {
+      "nodeId": "C3_001",
+      "dialogueText": "我和小D住同一间宿舍，最近两周，小D总在深夜11点后和对象打电话，声音虽然不大，但我睡眠浅，每次都被吵醒，翻来覆去到凌晨才能睡着。昨天早上我顶着黑眼圈提醒TA，TA却笑着说“知道了”，结果昨晚依旧聊到12点多。",
+      "imageResPath": "Images/C3_001",
+      "posX": 100,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C3_001_opt01",
+          "text": "凌晨被吵醒后，猛地坐起来吼：“你能不能别打了！我还要睡觉！”",
+          "nextNodeId": "C3_002",
+          "scoreEffects": [{"key": "激越", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C3_001_opt02",
+          "text": "捂着被子偷偷哭，觉得小D根本不考虑别人，越想越委屈",
+          "nextNodeId": "C3_003",
+          "scoreEffects": [{"key": "抑郁情绪", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C3_001_opt03",
+          "text": "早上起床后，找小D认真说：“我睡眠浅，你深夜打电话我总醒，能不能改成晚上10点前打？”",
+          "nextNodeId": "C3_002",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C3_001_opt04",
+          "text": "没再提醒，自己买了副耳塞，想着“忍忍就过去了”",
+          "nextNodeId": "C3_003",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C3_002",
+      "dialogueText": "小D愣了一下，随即露出愧疚的表情：“啊？我还以为声音很小不影响你……对不起对不起，我对象最近在准备考研，只有晚上11点后才有空。我下次要么去走廊打，要么提前和TA约好时间，绝对不吵你睡觉了！”",
+      "imageResPath": "Images/C3_002",
+      "posX": 300,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C3_002_opt01",
+          "text": "还是有点气，说“早这样不就好了”，转身去洗漱，没再理TA",
+          "nextNodeId": "C3_003",
+          "scoreEffects": [{"key": "易怒", "value": 0.2}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C3_002_opt02",
+          "text": "笑着说“没事，我知道你不是故意的，去走廊打太冷了，我们一起想办法调整时间”",
+          "nextNodeId": "C3_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C3_002_opt03",
+          "text": "犹豫地说“那你去走廊打吧，别冻着就行”，心里还是有点介意",
+          "nextNodeId": "C3_003",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C3_002_opt04",
+          "text": "提议：“我睡前会看会儿书，你要是10点半到11点打，声音轻一点，我应该能适应”",
+          "nextNodeId": "C3_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C3_003",
+      "dialogueText": "当天晚上，我正准备睡觉，小D拿着手机轻手轻脚走到门口，朝我比了个“嘘”的手势，然后悄悄带上门去了走廊。凌晨我起夜时，发现TA裹着厚厚的外套，在走廊尽头小声打电话，耳朵冻得通红。",
+      "imageResPath": "Images/C3_003",
+      "posX": 500,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C3_003_opt01",
+          "text": "走过去把TA拉进宿舍：“别在外面冻着了，进来打吧，我戴耳塞就行”",
+          "nextNodeId": "C3_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C3_003_opt02",
+          "text": "假装没看见，悄悄回床上，心里有点不是滋味",
+          "nextNodeId": "C3_End01",
+          "scoreEffects": [{"key": "回避", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C3_003_opt03",
+          "text": "从衣柜里拿了条围巾递给TA：“披着吧，别感冒了，下次提前说，我们错开时间”",
+          "nextNodeId": "C3_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C3_003_opt04",
+          "text": "问TA：“你对象不能中午抽10分钟打电话吗？总在晚上打太不方便了”",
+          "nextNodeId": "C3_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C3_004",
+      "dialogueText": "小D接过围巾，眼眶有点红：“其实我也不想麻烦你，之前没注意到影响你睡觉，真的很抱歉。我们刚才约好了，以后TA中午午休时给我打5分钟，晚上10点前再聊一会儿，绝对不耽误你休息了。” 说着从包里掏出一盒巧克力：“这个给你，谢谢你愿意体谅我。”",
+      "imageResPath": "Images/C3_004",
+      "posX": 700,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C3_004_opt01",
+          "text": "接过巧克力笑着说：“我们是室友嘛，互相体谅是应该的，下次有问题直接说！”",
+          "nextNodeId": "C3_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C3_004_opt02",
+          "text": "摆摆手说“不用这么客气”，心里觉得舒服多了",
+          "nextNodeId": "C3_End01",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C3_004_opt03",
+          "text": "无所谓地说“巧克力我收下了，以后别再半夜打电话就行”",
+          "nextNodeId": "C3_End02",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C3_004_opt04",
+          "text": "笑着说“那我也有个条件，下次你对象来送零食，记得分我一半”",
+          "nextNodeId": "C3_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C3_End01",
+      "dialogueText": "宿舍生活就像拼图，需要互相迁就才能拼出舒服的模样。你的体谅，TA也看在眼里。",
+      "imageResPath": "Images/C3_End01",
+      "posX": 900,
+      "posY": 200,
+      "options": []
+    },
+    {
+      "nodeId": "C3_End02",
+      "dialogueText": "不纠结小事，不勉强关系，保持合适的距离，也是一种舒服的相处方式。",
+      "imageResPath": "Images/C3_End02",
+      "posX": 900,
+      "posY": 300,
+      "options": []
+    },
+    {
+      "nodeId": "C3_End03",
+      "dialogueText": "恭喜解锁“宿舍和谐大使”称号！真诚沟通+互相体谅，是化解矛盾的万能钥匙。",
+      "imageResPath": "Images/C3_End03",
+      "posX": 900,
+      "posY": 400,
+      "options": []
+    }
+  ]
+}

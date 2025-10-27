@@ -1,0 +1,194 @@
+{
+  "title": "C7-小组合作+责任担当",
+  "startNodeId": "C7_001",
+  "nodes": [
+    {
+      "nodeId": "C7_001",
+      "dialogueText": "我和小G、小H组队做专业课程设计，约定好每人负责一个模块，下周提交。但昨天小组讨论时，小G支支吾吾说“我最近忙着兼职，还没开始做”，小H也跟着说“我以为你俩会先弄，我就没着急”。眼看 deadline 只剩3天，大部分内容还没动笔，我瞬间慌了神。",
+      "imageResPath": "Images/C7_001.png",
+      "posX": 100,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C7_001_opt01",
+          "text": "当场发火：“当初都说好了分工！你们不做早说啊，现在才告诉我！”",
+          "nextNodeId": "C7_002",
+          "scoreEffects": [{"key": "激越", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C7_001_opt02",
+          "text": "心里又急又委屈，觉得自己倒霉遇到不靠谱的队友，默默坐在那发呆",
+          "nextNodeId": "C7_003",
+          "scoreEffects": [{"key": "抑郁情绪", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C7_001_opt03",
+          "text": "深吸一口气说：“现在生气也没用，我们先把剩下的工作重新分一分，确保能赶完。”",
+          "nextNodeId": "C7_002",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C7_001_opt04",
+          "text": "没多说什么，心里决定“大不了我自己多做一点，总不能让大家都挂科”",
+          "nextNodeId": "C7_003",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C7_002",
+      "dialogueText": "小G和小H对视一眼，都低下头。小G小声说：“对不起，我兼职的地方突然加班，实在抽不开身，我今晚就请假赶工。” 小H也说：“我错了，不该拖延，我现在就回宿舍查资料，保证明天早上出初稿。” 看着两人愧疚的样子，你也缓和了语气。",
+      "imageResPath": "Images/C7_002.png",
+      "posX": 300,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C7_002_opt01",
+          "text": "还是有点不满：“早这样不就好了，现在赶紧行动，别再耽误时间！”",
+          "nextNodeId": "C7_004",
+          "scoreEffects": [{"key": "易怒", "value": 0.2}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C7_002_opt02",
+          "text": "拿出笔记本说：“那我们现在把任务拆细，小G负责数据整理，小H写理论部分，我来做框架和收尾，随时线上同步进度。”",
+          "nextNodeId": "C7_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C7_002_opt03",
+          "text": "犹豫地说“我怕你们赶不及，要不我多承担一点？”",
+          "nextNodeId": "C7_003",
+          "scoreEffects": [{"key": "过度负责", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C7_002_opt04",
+          "text": "提议：“我们今晚一起去图书馆加班，有问题随时讨论，效率更高。”",
+          "nextNodeId": "C7_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C7_003",
+      "dialogueText": "接下来两天，你几乎连轴转，不仅做完了自己的模块，还帮小G整理了一半数据，替小H补了理论部分的漏洞。提交前一晚，小G和小H看着你熬红的眼睛，递过来一杯热奶茶：“真的对不起，这次全靠你，下次我们肯定提前做好，再也不拖后腿了。”",
+      "imageResPath": "Images/C7_003.png",
+      "posX": 500,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C7_003_opt01",
+          "text": "接过奶茶说：“这次算了，下次记得我们是一个小组，要一起负责。”",
+          "nextNodeId": "C7_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C7_003_opt02",
+          "text": "摇摇头说“没事，反正都做完了”，心里却有点不舒服",
+          "nextNodeId": "C7_End01",
+          "scoreEffects": [{"key": "委屈", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C7_003_opt03",
+          "text": "笑着说：“那下次你们可得请我吃顿好的，弥补我这两天的黑眼圈！”",
+          "nextNodeId": "C7_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C7_003_opt04",
+          "text": "认真说：“其实分工就是要各自负责，下次提前规划好时间，就不用这么赶了。”",
+          "nextNodeId": "C7_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C7_004",
+      "dialogueText": "课程设计提交后，老师在课堂上表扬了你们的作品：“框架清晰，数据扎实，能看出是用心合作的结果。” 下课後，小G和小H主动拉着你：“下次小组作业还跟你一组！我们已经列好时间规划表了，绝对不再拖后腿！”",
+      "imageResPath": "Images/C7_004.png",
+      "posX": 700,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C7_004_opt01",
+          "text": "笑着答应：“好啊，这次表现不错，下次继续加油！”",
+          "nextNodeId": "C7_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C7_004_opt02",
+          "text": "点点头说“可以，但下次要按规划表来”，心里踏实了不少",
+          "nextNodeId": "C7_End01",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C7_004_opt03",
+          "text": "无所谓地说“都行，只要大家别再临时抱佛脚就行”",
+          "nextNodeId": "C7_End02",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C7_004_opt04",
+          "text": "调侃说“可以，但下次加班的奶茶得你们包了！”",
+          "nextNodeId": "C7_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C7_End01",
+      "dialogueText": "合作的意义，是互相支撑而非独自硬扛。你的包容，让队友学会了成长。",
+      "imageResPath": "Images/C7_End01.png",
+      "posX": 900,
+      "posY": 200,
+      "options": []
+    },
+    {
+      "nodeId": "C7_End02",
+      "dialogueText": "不纠结过往，只关注当下，用简单的心态面对合作，反而更轻松。",
+      "imageResPath": "Images/C7_End02.png",
+      "posX": 900,
+      "posY": 300,
+      "options": []
+    },
+    {
+      "nodeId": "C7_End03",
+      "dialogueText": "恭喜解锁“团队粘合剂”称号！好的合作，是一起进步，而非一个人的孤军奋战。",
+      "imageResPath": "Images/C7_End03.png",
+      "posX": 900,
+      "posY": 400,
+      "options": []
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "title": "C8-师生误会+勇气沟通",
+  "startNodeId": "C8_001",
+  "nodes": [
+    {
+      "nodeId": "C8_001",
+      "dialogueText": "上周我把精心准备的论文初稿发给了指导老师李老师，今天上课前，李老师叫住我说：“你的初稿写得太敷衍了，框架混乱，论据也不充分，这周必须重写。” 周围同学投来的目光让我脸发烫——我明明花了两周查资料、改框架，却被说“敷衍”，心里又委屈又生气。",
+      "imageResPath": "Images/C8_001.png",
+      "posX": 100,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C8_001_opt01",
+          "text": "反驳说“我花了很多时间准备！您是不是没仔细看？”",
+          "nextNodeId": "C8_002",
+          "scoreEffects": [{"key": "激越", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C8_001_opt02",
+          "text": "低着头说“好”，回到座位后偷偷抹眼泪，觉得老师不认可自己",
+          "nextNodeId": "C8_003",
+          "scoreEffects": [{"key": "自我否定", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C8_001_opt03",
+          "text": "冷静说：“李老师，我可能没表达清楚我的思路，您有空的时候，我想跟您详细汇报下我的框架。”",
+          "nextNodeId": "C8_002",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C8_001_opt04",
+          "text": "没解释，心里想着“反正说了你也不信，重写就重写吧”",
+          "nextNodeId": "C8_003",
+          "scoreEffects": [{"key": "回避", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C8_002",
+      "dialogueText": "下午你去办公室找李老师，刚拿出论文框架图，李老师就愣了：“哦？你是按这个‘问题-原因-对策’的逻辑写的？我上周看的初稿好像不是这个框架，排版也很乱。” 他翻了翻电脑，突然拍了下额头：“哎呀，我搞混了！你发的第二版初稿我存成草稿了，上周看的是另一个同学的，真是对不起，错怪你了！”",
+      "imageResPath": "Images/C8_002.png",
+      "posX": 300,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C8_002_opt01",
+          "text": "松了口气说“原来是这样！我还以为自己写得真的很差”",
+          "nextNodeId": "C8_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C8_002_opt02",
+          "text": "有点无奈说“老师，您下次可别再搞混了，我吓得差点重写”",
+          "nextNodeId": "C8_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C8_002_opt03",
+          "text": "尴尬地笑了笑说“没事，误会解开就好”，转身想走",
+          "nextNodeId": "C8_003",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C8_002_opt04",
+          "text": "趁机说“那您现在能帮我看看这个框架吗？我总觉得对策部分不够具体”",
+          "nextNodeId": "C8_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C8_003",
+      "dialogueText": "你花了三天重写论文，把框架调整得更简单，论据也换成了更基础的资料。提交后第二天，李老师叫你去办公室，拿着你的新初稿说：“你这次的思路怎么反而不如上次清晰？我记得你之前跟我提过‘问题-原因-对策’的逻辑，怎么没按那个写？” 你愣住了，原来老师还记得你最初的想法。",
+      "imageResPath": "Images/C8_003.png",
+      "posX": 500,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C8_003_opt01",
+          "text": "小声说“您上次说我写得敷衍，我以为您不认可那个框架，就改了”",
+          "nextNodeId": "C8_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C8_003_opt02",
+          "text": "心里委屈，说“我还以为您觉得那个框架不好”，没再解释",
+          "nextNodeId": "C8_End01",
+          "scoreEffects": [{"key": "委屈", "value": 0.25}],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C8_003_opt03",
+          "text": "拿出之前的框架图说“那您看这个版本，我还是按这个改回去吧”",
+          "nextNodeId": "C8_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C8_003_opt04",
+          "text": "认真说“其实我还是觉得最初的框架更合理，就是怕您不认可”",
+          "nextNodeId": "C8_004",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C8_004",
+      "dialogueText": "李老师接过框架图，仔细看了一会儿说：“这个框架很好，逻辑很清晰，上次是我搞错了初稿，让你受委屈了。你要相信自己的判断，有想法就大胆说，不用因为我的一句话就否定自己。” 他还拿出红笔，在“对策部分”标注了几个可以补充的案例，说“按这个思路改，肯定能拿高分”。",
+      "imageResPath": "Images/C8_004.png",
+      "posX": 700,
+      "posY": 200,
+      "options": [
+        {
+          "id": "C8_004_opt01",
+          "text": "点点头说“谢谢老师！我知道了，以后有想法会主动跟您沟通”",
+          "nextNodeId": "C8_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C8_004_opt02",
+          "text": "笑着说“太好了！我之前一直担心这个框架不行，现在放心了”",
+          "nextNodeId": "C8_End01",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C8_004_opt03",
+          "text": "无所谓地说“好，我按您说的改”，心里却很感谢老师的认可",
+          "nextNodeId": "C8_End02",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        },
+        {
+          "id": "C8_004_opt04",
+          "text": "调皮地说“老师，那您下次可不能再搞混我的论文了，不然我可要‘投诉’您”",
+          "nextNodeId": "C8_End03",
+          "scoreEffects": [],
+          "audioTriggerType": 0,
+          "audioResPath": ""
+        }
+      ]
+    },
+    {
+      "nodeId": "C8_End01",
+      "dialogueText": "误会不可怕，可怕的是不敢说出真相。你的坦诚，不仅解开了误会，还让老师看到了你的认真。",
+      "imageResPath": "Images/C8_End01.png",
+      "posX": 900,
+      "posY": 200,
+      "options": []
+    },
+    {
+      "nodeId": "C8_End02",
+      "dialogueText": "不纠结对错，只关注解决问题，这样的心态，能让你在成长中少走很多弯路。",
+      "imageResPath": "Images/C8_End02.png",
+      "posX": 900,
+      "posY": 300,
+      "options": []
+    },
+    {
+      "nodeId": "C8_End03",
+      "dialogueText": "恭喜解锁“勇气沟通者”称号！敢于表达自己，才能让别人真正理解你的想法。",
+      "imageResPath": "Images/C8_End03.png",
+      "posX": 900,
+      "posY": 400,
+      "options": []
+    }
+  ]
+}

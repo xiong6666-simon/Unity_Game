@@ -1,0 +1,224 @@
+{
+    "title": "C5-情绪压力+亲密关系",
+    "startNodeId": "C5_001",
+    "nodes": [
+      {
+        "nodeId": "C5_001",
+        "dialogueText": "小A是我的大学室友，也是我最好的朋友。某天起，我发现TA越来越不找我，感觉奇怪。直到那天，我看见小A和一个异性迎面走来，很亲密地说笑。",
+        "imageResPath": "Images/C5_001",
+        "posX": 100,
+        "posY": 200,
+        "options": [
+          {
+            "id": "C5_001_opt01",
+            "text": "生气地质问小A对方是谁",
+            "nextNodeId": "C5_002",
+            "scoreEffects": [
+              {
+                "key": "激越",
+                "value": 0.25
+              }
+            ],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          },
+          {
+            "id": "C5_001_opt02",
+            "text": "感觉很失落，错开眼神走掉",
+            "nextNodeId": "C5_003",
+            "scoreEffects": [
+              {
+                "key": "抑郁情绪",
+                "value": 0.25
+              }
+            ],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          },
+          {
+            "id": "C5_001_opt03",
+            "text": "礼貌询问小A和异性的关系",
+            "nextNodeId": "C5_002",
+            "scoreEffects": [],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          },
+          {
+            "id": "C5_001_opt04",
+            "text": "笑一笑，不说话，走掉",
+            "nextNodeId": "C5_003",
+            "scoreEffects": [],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          }
+        ]
+      },
+      {
+        "nodeId": "C5_002",
+        "dialogueText": "面对我的询问，小A有些不好意思地承认：“这是我对象，我们刚在一起没多久，还没来得及告诉你。”",
+        "imageResPath": "Images/C5_002",
+        "posX": 300,
+        "posY": 200,
+        "options": [
+          {
+            "id": "C5_002_opt01",
+            "text": "责怪小A隐瞒恋爱和冷落自己，离开",
+            "nextNodeId": "C5_003",
+            "scoreEffects": [
+              {
+                "key": "激越",
+                "value": 0.25
+              }
+            ],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          },
+          {
+            "id": "C5_002_opt02",
+            "text": "内心怀疑小A谈恋爱后疏远自己，离开",
+            "nextNodeId": "C5_003",
+            "scoreEffects": [
+              {
+                "key": "多疑",
+                "value": 0.25
+              }
+            ],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          },
+          {
+            "id": "C5_002_opt03",
+            "text": "礼貌问候后离开",
+            "nextNodeId": "C5_003",
+            "scoreEffects": [],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          },
+          {
+            "id": "C5_002_opt04",
+            "text": "祝福并打趣两人后离开",
+            "nextNodeId": "C5_003",
+            "scoreEffects": [],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          }
+        ]
+      },
+      {
+        "nodeId": "C5_003",
+        "dialogueText": "回到寝室，小A已经在书桌前看书了，气氛有些微妙。",
+        "imageResPath": "Images/C5_003",
+        "posX": 500,
+        "posY": 200,
+        "options": [
+          {
+            "id": "C5_003_opt01",
+            "text": "问小A为什么谈恋爱后疏远自己",
+            "nextNodeId": "C5_004",
+            "scoreEffects": [],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          },
+          {
+            "id": "C5_003_opt02",
+            "text": "内心失落，不说话",
+            "nextNodeId": "C5_End01",
+            "scoreEffects": [
+              {
+                "key": "抑郁情绪",
+                "value": 0.25
+              }
+            ],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          },
+          {
+            "id": "C5_003_opt03",
+            "text": "没啥感觉",
+            "nextNodeId": "C5_End02",
+            "scoreEffects": [],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          },
+          {
+            "id": "C5_003_opt04",
+            "text": "揶揄小A见色忘义",
+            "nextNodeId": "C5_004",
+            "scoreEffects": [],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          }
+        ]
+      },
+      {
+        "nodeId": "C5_004",
+        "dialogueText": "面对我的疑问，小A放下书说：“最近确实光顾着和对象相处，忽略了你，很抱歉……其实我一直想找机会跟你说，但怕你觉得我重色轻友。”",
+        "imageResPath": "Images/C5_004",
+        "posX": 700,
+        "posY": 200,
+        "options": [
+          {
+            "id": "C5_004_opt01",
+            "text": "难过，感觉自己对TA没那么重要",
+            "nextNodeId": "C5_End01",
+            "scoreEffects": [
+              {
+                "key": "抑郁情绪",
+                "value": 0.25
+              }
+            ],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          },
+          {
+            "id": "C5_004_opt02",
+            "text": "有点失落但理解接受",
+            "nextNodeId": "C5_End01",
+            "scoreEffects": [],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          },
+          {
+            "id": "C5_004_opt03",
+            "text": "不知道为什么小A要道歉，不在意这事",
+            "nextNodeId": "C5_End02",
+            "scoreEffects": [],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          },
+          {
+            "id": "C5_004_opt04",
+            "text": "原谅并祝福小A",
+            "nextNodeId": "C5_End03",
+            "scoreEffects": [],
+            "audioTriggerType": 0,
+            "audioResPath": ""
+          }
+        ]
+      },
+      {
+        "nodeId": "C5_End01",
+        "dialogueText": "别担心，总有人爱你。",
+        "imageResPath": "Images/C5_End01",
+        "posX": 900,
+        "posY": 200,
+        "options": []
+      },
+      {
+        "nodeId": "C5_End02",
+        "dialogueText": "超绝钝感，情绪稳定。",
+        "imageResPath": "Images/C5_End02",
+        "posX": 900,
+        "posY": 300,
+        "options": []
+      },
+      {
+        "nodeId": "C5_End03",
+        "dialogueText": "恭喜你获得温暖小太阳称号~",
+        "imageResPath": "Images/C5_End03",
+        "posX": 900,
+        "posY": 400,
+        "options": []
+      }
+    ]
+  }
